@@ -48,8 +48,7 @@ jobs:
           set -euo pipefail
 
           PROJECT_DIR=""
-          ARCHIVE="$GITHUB_WORKSPACE/PromptStudioAndroid_API36_Fixed.zip"
-
+          ARCHIVE="$GITHUB_WORKSPACE/PromptStudioAndroid_API36_Fixed_Updated.zip"
           # Case 1: The Gradle project has already been extracted into the repository root.
           if [[ -f "$GITHUB_WORKSPACE/settings.gradle" && -f "$GITHUB_WORKSPACE/app/build.gradle" ]]; then
             PROJECT_DIR="$GITHUB_WORKSPACE"
